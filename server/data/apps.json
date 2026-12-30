@@ -4589,7 +4589,7 @@
       "app",
       "open source"
     ],
-    "appUrl": "https://sc137.github.io/Podcaster-by-Muse/",
+    "appUrl": "https://podcaster.scivx.net/",
     "appIconUrl": "podcaster.png",
     "platforms": [
       "Web",
@@ -4603,35 +4603,35 @@
     "supportedElements": [
       {
         "elementName": "Chapters",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       },
       {
         "elementName": "Transcript",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       },
       {
         "elementName": "Funding",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       },
       {
         "elementName": "Person",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       },
       {
         "elementName": "Soundbite",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       },
       {
         "elementName": "GUID",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       },
       {
         "elementName": "Live",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       },
       {
         "elementName": "Search",
-        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+        "elementURL": "https://podcaster.scivx.net/"
       }
     ],
     "tagLine": "Free open-source podcast player that runs in your browser and installs as a PWA. No account, local data, offline downloads, OPML import/export. By Sable Cantus."
